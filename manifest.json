@@ -1,0 +1,9 @@
+{
+  "id": "local-graph-query",
+  "name": "Local Graph Query",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Drives the local graph's filter from a frontmatter property on the active note, with vault-default fallback and templating tokens.",
+  "author": "Tylen (via Claude)",
+  "isDesktopOnly": false
+}
